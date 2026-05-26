@@ -12723,6 +12723,33 @@ document.addEventListener("DOMContentLoaded", function(){
 }
 </style>
 
+<style id="codex-hero-cleanup-final">
+.hero .scroll-hint,
+.scroll-hint {
+  display:none !important;
+}
+
+.hero h1::after,
+.hero-content h1::after,
+.hero-copy::before,
+.hero-copy::after {
+  display:none !important;
+  content:none !important;
+}
+</style>
+
+<script id="codex-youtube-portfolio-link-final">
+document.addEventListener("DOMContentLoaded", function () {
+  var youtubeUrl = "https://www.youtube.com/@%EB%AA%A8%EB%8B%B4%EB%AF%B8%EB%94%94%EC%96%B4";
+  var firstHeroButton = document.querySelector(".hero-actions .btn:not(.dark)");
+  if (!firstHeroButton) return;
+  firstHeroButton.setAttribute("href", youtubeUrl);
+  firstHeroButton.setAttribute("target", "_blank");
+  firstHeroButton.setAttribute("rel", "noreferrer");
+  firstHeroButton.textContent = "포트폴리오 보기 →";
+});
+</script>
+
 <script id="codex-responsive-portfolio-fix">
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll("#works [data-video-id]").forEach(function (card) {
